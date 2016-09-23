@@ -1,1 +1,1 @@
-Welcome to the malp wiki!
+[Screenshots](https://github.com/gateship-one/malp/wiki/Screenshots)
