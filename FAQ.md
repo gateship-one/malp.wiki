@@ -11,6 +11,12 @@
 * Where can I find the current playlist of MPD?
    * _Swipe up the bar at the bottom (NowPlayingView) and tip on the list icon at the top_
 
+* Where can I find saved playlists, server properties, server profiles or a search function?
+   * _Swipe from the left border of your screen. A wild navdrawer will appear ;)_
+
+* How can I update my MPD library?
+   * _You can update the whole library from the server properties view. Alternatively you can use the file browser to select the folder from which you want to start an update. The option is hidden in the menu (right top icon) of the currently shown directory._
+
 * My music library looks chaotic in M.A.L.P.
    * _M.A.L.P. is designed to work best with MusicBrainz tagged libraries. Try using [MusicBrainz Picard](https://picard.musicbrainz.org/)_
 
