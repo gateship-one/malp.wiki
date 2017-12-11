@@ -21,7 +21,7 @@
   * _MPD is supported from version 0.14 upwards_
 
 * Does M.A.L.P. work with [Mopidy](https://www.mopidy.com/)?
-   * _It may or may not. Mopidy has a [history](https://www.github.com/mopidy/mopidy/issues/1315)) of mimicking the MPD protocol with some errors that can result in misbehavior. Please open an issue but state that you are using Mopidy!_
+   * _It may or may not. Mopidy has a [history](https://www.github.com/mopidy/mopidy/issues/1315) of mimicking the MPD protocol with some errors that can result in misbehavior. Please open an issue but state that you are using Mopidy!_
 
 
 * Does M.A.L.P. work with [Volumio](https://volumio.org/)?
