@@ -1,0 +1,42 @@
+# Frequently Asked Questions
+
+## Application usage
+
+* Does this music player even work?
+   * _This is not a music player. It is a remote control application for the [Music Player Daemon](http://www.musicpd.org) (MPD). If you are looking for a good music player checkout [Odyssey](https://github.com/gateship-one/odyssey)_
+
+* How can I use MPDs remote streaming capability?
+   * _Enable the option "Enable streaming from server" under the server profile and enter a valid streaming URL. Afterwards you can start streaming from the NowPlayingViews menu_
+
+* Where can I find the current playlist of MPD?
+   * _Swipe up the bar at the bottom (NowPlayingView) and tip on the list icon at the top_
+
+* My music library looks chaotic in M.A.L.P.
+   * _M.A.L.P. designed to work best with MusicBrainz tagged libraries. Try using [MusicBrainz Picard](https://picard.musicbrainz.org/)_
+
+* Where can I find technical information about the song being played
+   * _Swipe the cover image in the NowPlayingView up. There you can find the bitrate, channel count and bit resolution, samplerate of your music file._
+
+* Where is artwork being downloaded from?
+   * _As a default M.A.L.P. tries to load album covers from [MusicBrainz](http://www.musicbrainz.org) and artist images from [FanartTV](http://www.fanart.tv)_
+
+* What is the meaning of M.A.L.P.
+   * _This quest should be solved by the reader alone :)_
+
+## Contributing
+* How should I post an issue?
+   * Issues should only always contain the following information:
+      * Android version
+      * Device Manufacturer and model
+      * Version of M.A.L.P.
+      * Version of MPD
+      * What did you do to get to the issue
+
+* Can I help to translate M.A.L.P.?
+   * _Sure! We always welcome new translation contributions! Feel free to contact us about it or just open a Pull Request with a new translation_
+
+* I want to change the UI, should I just do it and open a Pull Request?
+   * _No! We like the user interface the way it is. Before changing it contact us first, sometimes we get used to non-intuitive things and are willing to change things_
+
+* I want to add new features to M.A.L.P., should I just implement them?
+    * _Also no! Just ask us first, to ensure they are implemented the way other features are implemented and fit good in the existing source code._
