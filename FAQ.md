@@ -36,7 +36,7 @@
    * _Sure! We always welcome new translation contributions! Feel free to contact us about it or just open a Pull Request with a new translation_
 
 * I want to change the UI, should I just do it and open a Pull Request?
-   * _No! We like the user interface the way it is. Before changing it contact us first, sometimes we get used to non-intuitive things and are willing to change things_
+   * _No! We like the user interface the way it is. Before changing it contact us, sometimes we get used to non-intuitive things and are willing to change things_
 
 * I want to add new features to M.A.L.P., should I just implement them?
     * _Also no! Just ask us first, to ensure they are implemented the way other features are implemented and fit good in the existing source code._
