@@ -17,6 +17,16 @@
 * Where can I find technical information about the song being played
    * _Swipe the cover image in the NowPlayingView up. There you can find the bitrate, channel count and bit resolution, samplerate of your music file._
 
+* What is the minimum version of MPD?
+  * _MPD is supported from version 0.14 upwards_
+
+* Does M.A.L.P. work with [Mopidy](https://www.mopidy.com/)?
+   * _It may or may not. Mopidy has a history of mimicking the MPD protocol with some errors that can result in misbehavior. Please open an issue but state that you are using Mopidy!_
+
+
+* Does M.A.L.P. work with [Volumio](https://volumio.org/)?
+   * _It may or may not. If it does not, please do not open bug reports!_
+
 * Where is artwork being downloaded from?
    * _As a default M.A.L.P. tries to load album covers from [MusicBrainz](http://www.musicbrainz.org) and artist images from [FanartTV](http://www.fanart.tv)_
 
@@ -31,6 +41,7 @@
       * Version of M.A.L.P.
       * Version of MPD
       * What did you do to get to the issue
+   * Logcat snippets are always welcomed
 
 * Can I help to translate M.A.L.P.?
    * _Sure! We always welcome new translation contributions! Feel free to contact us about it or just open a Pull Request with a new translation_
@@ -39,4 +50,4 @@
    * _No! We like the user interface the way it is. Before changing it contact us, sometimes we get used to non-intuitive things and are willing to change things_
 
 * I want to add new features to M.A.L.P., should I just implement them?
-    * _Also no! Just ask us first, to ensure they are implemented the way other features are implemented and fit good in the existing source code._
+    * _Also no! Just ask us first, to ensure they are implemented the way other features are implemented and fit well in the existing source code._
