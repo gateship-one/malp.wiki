@@ -17,10 +17,10 @@
 * How can I update my MPD library?
    * _You can update the whole library from the server properties view. Alternatively you can use the file browser to select the folder from which you want to start an update. The option is hidden in the menu (right top icon) of the currently shown directory._
 
-* My music library looks chaotic in M.A.L.P.
+* My music library looks chaotic in M.A.L.P.?
    * _M.A.L.P. is designed to work best with MusicBrainz tagged libraries. Try using [MusicBrainz Picard](https://picard.musicbrainz.org/)_
 
-* Where can I find technical information about the song being played
+* Where can I find technical information about the song being played?
    * _Swipe the cover image in the NowPlayingView up. There you can find the bitrate, channel count and bit resolution, samplerate of your music file._
 
 * What is the minimum version of MPD?
@@ -36,7 +36,7 @@
 * Where is artwork being downloaded from?
    * _As a default M.A.L.P. tries to load album covers from [MusicBrainz](http://www.musicbrainz.org) and artist images from [FanartTV](http://www.fanart.tv)_
 
-* What is the meaning of M.A.L.P.
+* What is the meaning of M.A.L.P.?
    * _This quest should be solved by the reader alone :)_
 
 ## Contributing
