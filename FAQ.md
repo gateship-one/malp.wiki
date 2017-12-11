@@ -12,7 +12,7 @@
    * _Swipe up the bar at the bottom (NowPlayingView) and tip on the list icon at the top_
 
 * My music library looks chaotic in M.A.L.P.
-   * _M.A.L.P. designed to work best with MusicBrainz tagged libraries. Try using [MusicBrainz Picard](https://picard.musicbrainz.org/)_
+   * _M.A.L.P. is designed to work best with MusicBrainz tagged libraries. Try using [MusicBrainz Picard](https://picard.musicbrainz.org/)_
 
 * Where can I find technical information about the song being played
    * _Swipe the cover image in the NowPlayingView up. There you can find the bitrate, channel count and bit resolution, samplerate of your music file._
