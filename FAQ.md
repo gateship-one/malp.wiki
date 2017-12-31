@@ -32,9 +32,11 @@
 * Does M.A.L.P. work with [Mopidy](https://www.mopidy.com/)?
    * _It may or may not. Mopidy has a [history](https://www.github.com/mopidy/mopidy/issues/1315) of mimicking the MPD protocol with some errors that can result in misbehavior. Please open an issue but state that you are using Mopidy!_
 
-
 * Does M.A.L.P. work with [Volumio](https://volumio.org/)?
    * _It may or may not. If it does not, please do not open bug reports!_
+
+* How can I use "local HTTP covers"?
+  * _Local HTTP covers can be activated on a per profile basis in the settings dialog for a MPD server profile. M.A.L.P. will try to fetch local HTTP covers before trying the selected album art provider. You can enter a cover URL in the server profile %d will be replaced by the path of the song playing. Bulk downloading is supported for the currently active profile._
 
 * Where is artwork being downloaded from?
    * _As a default M.A.L.P. tries to load album covers from [MusicBrainz](http://www.musicbrainz.org) and artist images from [FanartTV](http://www.fanart.tv)_
