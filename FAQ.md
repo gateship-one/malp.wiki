@@ -20,6 +20,9 @@
 * My music library looks chaotic in M.A.L.P.?
    * _M.A.L.P. is designed to work best with MusicBrainz tagged libraries. Try using [MusicBrainz Picard](https://picard.musicbrainz.org/)_
 
+* M.A.L.P. shows wrong artist images in the library, why?
+   * _This can occur if the "Use AlbumArtist tag" option is enabled in the setting. This is a technical limitation of the database queries to MPD (Albumartists grouped with Musicbrainz tags). M.A.L.P. tries to correct this as good as possible. If it annoys you too much, disable the AlbumArtist option in the preferences._
+
 * Where can I find technical information about the song being played?
    * _Swipe the cover image in the NowPlayingView up. There you can find the bitrate, channel count and bit resolution, samplerate of your music file._
 
