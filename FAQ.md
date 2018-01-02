@@ -17,6 +17,9 @@
 * How can I update my MPD library?
    * _You can update the whole library from the server properties view. Alternatively you can use the file browser to select the folder from which you want to start an update. The option is hidden in the menu (right top icon) of the currently shown directory._
 
+* Can I jump to the artist or album that is currently playing?
+  * _You can, by clicking and holding the finger on the currently playing song in the playlist. Select the right menu item from there._
+
 * My music library looks chaotic in M.A.L.P.?
    * _M.A.L.P. is designed to work best with MusicBrainz tagged libraries. Try using [MusicBrainz Picard](https://picard.musicbrainz.org/)_
 
@@ -25,6 +28,9 @@
 
 * Where can I find technical information about the song being played?
    * _Swipe the cover image in the NowPlayingView up. There you can find the bitrate, channel count and bit resolution, samplerate of your music file._
+
+* How can I switch MPD outputs?
+  * _You can either hold the speaker symbol of the NowPlayingView and toggle/switch to a certain output. Another way is to use the output list from the server properties view._
 
 * What is the minimum version of MPD?
   * _MPD is supported from version 0.14 upwards_
