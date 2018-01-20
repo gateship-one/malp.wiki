@@ -1,4 +1,6 @@
 # Frequently Asked Questions
+* How can I get in touch with you?
+   * _Feel free to send us an email to torschiffeins@gmail.com_
 
 ## Application usage
 
