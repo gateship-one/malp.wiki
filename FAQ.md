@@ -35,6 +35,9 @@
 * What is the minimum version of MPD?
   * _MPD is supported from version 0.14 upwards_
 
+* I bought streaming device XYZ and it does not work correctly with M.A.L.P., what should I do?
+  * _Ask your device manufacturer which MPD version they are using and request the source code (in compliance with the GPL license), with this you can open an issue or contact us via mail_
+
 * Does M.A.L.P. work with [Mopidy](https://www.mopidy.com/)?
    * _It may or may not. Mopidy has a [history](https://www.github.com/mopidy/mopidy/issues/1315) of mimicking the MPD protocol with some errors that can result in misbehavior. Please open an issue but state that you are using Mopidy!_
 
