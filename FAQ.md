@@ -7,6 +7,9 @@
 * Does this music player even work?
    * _This is not a music player. It is a remote control application for the [Music Player Daemon](http://www.musicpd.org) (MPD). If you are looking for a good music player checkout [Odyssey](https://github.com/gateship-one/odyssey)_
 
+* I can not connect to my MPD server because of error: ACK [3@0] {password} incorrect password, what to do?
+   * _If you provide a wrong password MALP will abort the connection attempt. Make sure to provide the correct password or no password at all to fallback to MPDs default permission:
+
 * How can I use MPDs remote streaming capability?
    * _Enable the option "Enable streaming from server" under the server profile and enter a valid streaming URL. Afterwards you can start streaming from the NowPlayingViews menu_
 
