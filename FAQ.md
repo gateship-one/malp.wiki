@@ -68,6 +68,9 @@
       * What did you do to get to the issue
    * Logcat snippets are always welcomed
 
+* Can I use services that provide a reward (e.g. cryptocurrencies) for opensource contributions to open my issue?
+   * _No! I will just close the issues without paying any attention to it._
+
 * Can I help to translate M.A.L.P.?
    * _Sure! We always welcome new translation contributions! Feel free to contact us about it or just open a Pull Request with a new translation_
 
